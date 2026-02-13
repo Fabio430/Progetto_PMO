@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddf00e74198d904428ed0289967929b9, type: 3}
+  m_Name: Level_06_prova
+  m_EditorClassIdentifier: 
+  levelName: Level 6
+  rows:
+  - ...B
+  blockMappings:
+  - character: 72
+    data: {fileID: 11400000, guid: 652329a9dbc254843877b9787d430c4b, type: 2}
+  - character: 73
+    data: {fileID: 11400000, guid: 7a5df4fd7df435048b40377111d09f16, type: 2}
+  - character: 66
+    data: {fileID: 11400000, guid: 7b313a338f5788843bc306d5ae70c6de, type: 2}
+  - character: 65
+    data: {fileID: 11400000, guid: 30e28bc8c6015314194412213b83958c, type: 2}

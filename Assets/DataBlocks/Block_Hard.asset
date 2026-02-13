@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54232fed1a9973945b749883d435e7cd, type: 3}
+  m_Name: Block_Hard
+  m_EditorClassIdentifier: 
+  sprite: {fileID: 262687912, guid: b80bf6d8003eb9f47b1ec397ff6cdf10, type: 3}
+  color: {r: 0.4339623, g: 0.4339623, b: 0.4339623, a: 1}
+  scoreValue: 200
+  maxHits: 2
+  prefab: {fileID: 2879922226790112600, guid: 90ce62fa103d3554c923fd355c11d07b, type: 3}
+  isUnbreakable: 0
+  canDropPowerUp: 0

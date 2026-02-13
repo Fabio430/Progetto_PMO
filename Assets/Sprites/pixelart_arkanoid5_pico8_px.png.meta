@@ -1,0 +1,1905 @@
+fileFormatVersion: 2
+guid: b80bf6d8003eb9f47b1ec397ff6cdf10
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 10
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spr_Paddle
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 267
+        width: 27
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15a7848694cd4174fb4b62654b5447fe
+      internalID: -548067317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_Paddle_Long
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 267
+        width: 33
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d431063e9e10574ebdf6ea8de610348
+      internalID: 1663718411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_Ball
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 283
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9766ad8b72f52fb48a15aa0fe3940c60
+      internalID: -1466375500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_Brick
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 293
+        width: 7
+        height: 3
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0845c175eeaacd2448fb3daac24ac959
+      internalID: -293787450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_Wall_Corner_Dx
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 364
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa1bbb24e78a72f46a7ab7edc1b803ab
+      internalID: -1931672241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_Wall_Corner_Sx
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 364
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c3d5c5df75e00e41a73822efa9368ae
+      internalID: 35417834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_Wall_H
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 363
+        width: 57
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 471145bd8870e0c43bb23acbe9a22ee0
+      internalID: -2074817379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_Wall_V
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 299
+        width: 8
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b9c9fc3c3fc6a0428a5121ea6015533
+      internalID: 1242532966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_Background_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17145b234dca8024aadeeec155d802eb
+      internalID: -2101673434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_Brick_Hard
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 283
+        width: 7
+        height: 3
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3492893e6ca0f4448787ea1136b41fb
+      internalID: 262687912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Expand_0
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 313
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b01fb7705f45177499a9fe1add5824ea
+      internalID: 1132839026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Expand_1
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 313
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e200ab2d539fb249b62505be28bb18d
+      internalID: -23729266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Expand_2
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 313
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63e29dc8520f5b34cbfb8f1b111560b2
+      internalID: -1999015146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Expand_3
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 313
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2cfbd7a57c64f74f852cad81c54368f
+      internalID: 1126907093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Expand_4
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 313
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfe4864fe4e23b64580bbc4b310d92b1
+      internalID: 1891417669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Expand_5
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 313
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92b2aaec3054c594ab7bacc7e8b16fa6
+      internalID: -1049211814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Expand_6
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 313
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 422a9b7be85f4be409a8f17a417c8503
+      internalID: -157912306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Expand_7
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 313
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2a2134a0e847904c8963f80f642214b
+      internalID: 380588458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Expand_8
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 313
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f37b4106e22ad047bc07df6a68ba8df
+      internalID: 2049316858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Catch_0
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 326
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1e6a3d3c7de31e4faa28db2a8fddee6
+      internalID: -394594951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Catch_1
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 326
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a84a962082e4984db550bf41ce0f084
+      internalID: 1010439387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Catch_2
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 326
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43f618f02fcc6ce4f8fcef2b1575f3e0
+      internalID: -622487476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Catch_3
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 326
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67b9671905cc97347b51e1f8b3f4bfc7
+      internalID: 1769324118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Catch_4
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 326
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da0374e0e0b15db4ab374d2504c8f12c
+      internalID: -1920202771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Catch_5
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 326
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdca2a5eac3aefd4ab4ae1f1bf0fbb26
+      internalID: -954371064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Catch_6
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 326
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3617774298c91b747be480a5a85bc9e0
+      internalID: 1082061575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Catch_7
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 326
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fff79f4adf36d8d4a977ae7750329e2e
+      internalID: -141531207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Catch_8
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 326
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de57d87dbf59567449e3b35cdba643aa
+      internalID: 873713275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Disruption_0
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 300
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 602bf043d23ea5a4ea8a147ef31c7a03
+      internalID: 157642154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Disruption_1
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 300
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d46a4a3c2022fbf49b9bc5c23713f5e9
+      internalID: -1601266899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Disruption_2
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 300
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0b91dd423bd5944e9ee191d0d8e6491
+      internalID: -1762690805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Disruption_3
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 300
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 236dcf06ce47c084882b583ee6346956
+      internalID: -1379620096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Disruption_4
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 300
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2be588a40df99914ba19d84cd42efa11
+      internalID: -88335704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Disruption_5
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 300
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce4cbe3b6b386dc40b28e80e1497a528
+      internalID: 1141849995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Disruption_6
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 300
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ce6b24f3e81bb948b03624ccff70755
+      internalID: 1128504170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Disruption_7
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 300
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10f6cd77bc5c531468d25fa39fec42f8
+      internalID: 370032273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Disruption_8
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 300
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45f3506c8d6f61840afbeabe1dfc52db
+      internalID: 939097869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_SpeedDown_0
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 287
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d72b090d68d46ea4ebe89e0eed241811
+      internalID: 1763332183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_SpeedDown_1
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 287
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97e2cef03695c3e4cb9d9ac3780c73a6
+      internalID: -100209011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_SpeedDown_2
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 287
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0145aca55547de447b47de8f1d6790e6
+      internalID: 2100019631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_SpeedDown_3
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 287
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98a67947588f8dd419564c3cd3b79f54
+      internalID: -157038704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_SpeedDown_4
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 287
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74c22d67466dff340a1be5ab7eacf96e
+      internalID: -140122288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_SpeedDown_5
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 287
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c11fb6c58b9828844b7d573c215cb810
+      internalID: -1484561758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_SpeedDown_6
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 287
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d202fdddfe95b64e9192cc7fe6a16e7
+      internalID: -667596605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_SpeedDown_7
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 287
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a4b9bc28aabe8a47bde75b9f8157069
+      internalID: -1404407772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_SpeedDown_8
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 287
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2f17e515611b994d8510fb94b8f8fc2
+      internalID: -1621761494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Break_0
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 274
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 353343d7cd3ca9a4a90cb39253c2738c
+      internalID: -2037684668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Break_1
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 274
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5861ec833187d9c44811fd6608bb5508
+      internalID: 123817046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Break_2
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 274
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e78de5a2df72e1247b7935df0079404d
+      internalID: 194716104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Break_3
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 274
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cc204c6b924aef4184c1554c4ce953b
+      internalID: -2124169910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Break_4
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 274
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c2cad667f6ec344e945665b429f1d6d
+      internalID: -1873592872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Break_5
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 274
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5edcdda76c97d142b0b15a3fda5122c
+      internalID: 826534525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Break_6
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 274
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6306a06e0d50c84d88245976a12b8eb
+      internalID: -8481641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Break_7
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 274
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d1de6868c095d54aaaae23fcfe9be48
+      internalID: -135244308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Break_8
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 274
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4bda02b04039b34f9e46a992b2b3497
+      internalID: 1159801375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_PlayerExtend_0
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 261
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52d6413307317614e868c26eb76d3963
+      internalID: -1462267316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_PlayerExtend_1
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 261
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c31a6bcf85daebe449148c4dc70e5318
+      internalID: -1525240084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_PlayerExtend_2
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 261
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2f5383d4240a0f41a5b3ec93eb5b4ab
+      internalID: 219682572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_PlayerExtend_3
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 261
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 942521111c319a84abb9ef00225af483
+      internalID: 413849700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_PlayerExtend_4
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 261
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edc01cf879887b7449dca072ce52b7ff
+      internalID: 1342449817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_PlayerExtend_5
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 261
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3aed02c2f9338d4f81c71a6c4c4ebfd
+      internalID: -1228661482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_PlayerExtend_6
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 261
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4454ec75646062a42b6670332165433a
+      internalID: -115019830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_PlayerExtend_7
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 261
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c02a5eb5dd2277d4e9e99c08f4baca70
+      internalID: 1862746104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_PlayerExtend_8
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 261
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13d086ce0eba8de47a52dc81f0d3336f
+      internalID: -769548599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Laser_0
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 339
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c777d559920b3a46aecc14eb266185d
+      internalID: 974100331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Laser_1
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 339
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e407f7a8627c9fe4c941c6bb1aa18fea
+      internalID: 2099828029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Laser_2
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 339
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0957bb3e4b14456419c3eeb027833249
+      internalID: 1616157107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Laser_3
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 339
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 859979607a6bd1e47949a40d1ac1df5d
+      internalID: -145385003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Laser_4
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 339
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fc06ae4c8d3fc643a344959efcb4528
+      internalID: 1203620369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Laser_5
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 339
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f2b978ab90192a47ac6554fca9fbd87
+      internalID: -873353118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Laser_6
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 339
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c853896ea794f14f8e21ef4ae87b697
+      internalID: 2130716666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Laser_7
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 339
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f73d01176d39764897db0199c4a985c
+      internalID: -303163738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_PowerUp_Laser_8
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 339
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19f54926988809747bfc7d1ab7278f4f
+      internalID: 432741548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_Bullet
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 277
+        width: 3
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae4a8d837b702714bb368dcb575a99f2
+      internalID: -974121449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_Paddle_Laser
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 267
+        width: 25
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 260c9f98769e5d14ca9d7577f18d58bb
+      internalID: 1858032206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_Background_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69043b75b88ec064e95b6de3a6cb48b0
+      internalID: -981904343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_Background_3
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 468c275e019af0e49a386279a69e2240
+      internalID: 60328723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_Background_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e95b6c07dfe04344d8132399d1e108e6
+      internalID: 459357719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_Background_5
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4abdd46a5ad33ba4c9e4a48cbba8d7a7
+      internalID: -871802730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_Background_6
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0e2a50170bcfc144ac3980323b0adf5
+      internalID: -1446572617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spr_Background_7
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 657c8f69586cda54581034b2825ff370
+      internalID: -1442914950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Spr_Background_1: -2101673434
+      Spr_Background_2: -981904343
+      Spr_Background_3: 60328723
+      Spr_Background_4: 459357719
+      Spr_Background_5: -871802730
+      Spr_Background_6: -1446572617
+      Spr_Background_7: -1442914950
+      Spr_Ball: -1466375500
+      Spr_Brick: -293787450
+      Spr_Brick_Hard: 262687912
+      Spr_Bullet: -974121449
+      Spr_Paddle: -548067317
+      Spr_Paddle_Laser: 1858032206
+      Spr_Paddle_Long: 1663718411
+      Spr_PowerUp_Break_0: -2037684668
+      Spr_PowerUp_Break_1: 123817046
+      Spr_PowerUp_Break_2: 194716104
+      Spr_PowerUp_Break_3: -2124169910
+      Spr_PowerUp_Break_4: -1873592872
+      Spr_PowerUp_Break_5: 826534525
+      Spr_PowerUp_Break_6: -8481641
+      Spr_PowerUp_Break_7: -135244308
+      Spr_PowerUp_Break_8: 1159801375
+      Spr_PowerUp_Catch_0: -394594951
+      Spr_PowerUp_Catch_1: 1010439387
+      Spr_PowerUp_Catch_2: -622487476
+      Spr_PowerUp_Catch_3: 1769324118
+      Spr_PowerUp_Catch_4: -1920202771
+      Spr_PowerUp_Catch_5: -954371064
+      Spr_PowerUp_Catch_6: 1082061575
+      Spr_PowerUp_Catch_7: -141531207
+      Spr_PowerUp_Catch_8: 873713275
+      Spr_PowerUp_Disruption_0: 157642154
+      Spr_PowerUp_Disruption_1: -1601266899
+      Spr_PowerUp_Disruption_2: -1762690805
+      Spr_PowerUp_Disruption_3: -1379620096
+      Spr_PowerUp_Disruption_4: -88335704
+      Spr_PowerUp_Disruption_5: 1141849995
+      Spr_PowerUp_Disruption_6: 1128504170
+      Spr_PowerUp_Disruption_7: 370032273
+      Spr_PowerUp_Disruption_8: 939097869
+      Spr_PowerUp_Expand_0: 1132839026
+      Spr_PowerUp_Expand_1: -23729266
+      Spr_PowerUp_Expand_2: -1999015146
+      Spr_PowerUp_Expand_3: 1126907093
+      Spr_PowerUp_Expand_4: 1891417669
+      Spr_PowerUp_Expand_5: -1049211814
+      Spr_PowerUp_Expand_6: -157912306
+      Spr_PowerUp_Expand_7: 380588458
+      Spr_PowerUp_Expand_8: 2049316858
+      Spr_PowerUp_Laser_0: 974100331
+      Spr_PowerUp_Laser_1: 2099828029
+      Spr_PowerUp_Laser_2: 1616157107
+      Spr_PowerUp_Laser_3: -145385003
+      Spr_PowerUp_Laser_4: 1203620369
+      Spr_PowerUp_Laser_5: -873353118
+      Spr_PowerUp_Laser_6: 2130716666
+      Spr_PowerUp_Laser_7: -303163738
+      Spr_PowerUp_Laser_8: 432741548
+      Spr_PowerUp_PlayerExtend_0: -1462267316
+      Spr_PowerUp_PlayerExtend_1: -1525240084
+      Spr_PowerUp_PlayerExtend_2: 219682572
+      Spr_PowerUp_PlayerExtend_3: 413849700
+      Spr_PowerUp_PlayerExtend_4: 1342449817
+      Spr_PowerUp_PlayerExtend_5: -1228661482
+      Spr_PowerUp_PlayerExtend_6: -115019830
+      Spr_PowerUp_PlayerExtend_7: 1862746104
+      Spr_PowerUp_PlayerExtend_8: -769548599
+      Spr_PowerUp_SpeedDown_0: 1763332183
+      Spr_PowerUp_SpeedDown_1: -100209011
+      Spr_PowerUp_SpeedDown_2: 2100019631
+      Spr_PowerUp_SpeedDown_3: -157038704
+      Spr_PowerUp_SpeedDown_4: -140122288
+      Spr_PowerUp_SpeedDown_5: -1484561758
+      Spr_PowerUp_SpeedDown_6: -667596605
+      Spr_PowerUp_SpeedDown_7: -1404407772
+      Spr_PowerUp_SpeedDown_8: -1621761494
+      Spr_Wall_Corner_Dx: -1931672241
+      Spr_Wall_Corner_Sx: 35417834
+      Spr_Wall_H: -2074817379
+      Spr_Wall_V: 1242532966
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

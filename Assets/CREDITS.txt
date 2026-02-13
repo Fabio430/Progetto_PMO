@@ -1,0 +1,7 @@
+Il progetto fa uso di font e di asset grafici e sonori distribuiti con licenza libera (CC0 o CC-BY). Di seguito i crediti agli autori originali:
+    • Sprite Pack: https://opengameart.org/content/arkanoid-pico-8-assets
+    • Effetti Sonori:
+        ◦ https://opengameart.org/content/50-cc0-retro-synth-sfx
+        ◦ https://opengameart.org/content/40-sci-fi-nes-sound-effects
+        ◦ altri effetti sonori generati con Chiptone: https://sfbgames.itch.io/chiptone
+    • Font: https://www.dafont.com/it/press-start-2p.font
